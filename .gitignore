@@ -1,0 +1,13 @@
+# Local / runtime
+.B4M-dpt/
+*.log
+*.apk
+*.aab
+tmp/
+.DS_Store
+
+# Editor
+*.swp
+*~
+.idea/
+.vscode/
