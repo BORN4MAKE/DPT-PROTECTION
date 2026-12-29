@@ -114,7 +114,7 @@ show_banner() {
     box_top
     box_line "${BOLD}${CYAN}B4M DPT${RESET}  ·  Protect"
     box_mid
-    box_line "Channel : @DEMONICMIDZ"
+    box_line "Channel : @DEMONICMODZ"
     box_line "Admin   : @BORN4MAKE"
     box_line "Version : $TOOL_VERSION"
     box_line "Engine  : ${DPT_ENGINE_VERSION:-unknown}"
