@@ -37,9 +37,3 @@ Copy and paste the following command into Termux:
 
 ```bash
 pkg install -y git && git clone --depth 1 --single-branch https://github.com/BORN4MAKE/DPT-PROTECTION.git && cd dpt && bash install.sh
-
-**🔧 Step 3 — Complete Setup**
-Wait for the installation process to finish. Follow any on-screen prompts if required.
-
-**✅ Step 4 — Installation Complete**
-Once the process finishes successfully, your setup is ready.
