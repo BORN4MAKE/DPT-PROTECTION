@@ -36,4 +36,4 @@ Launch Termux on your Android device.
 Copy and paste the following command into Termux:
 
 ```bash
-pkg install -y git && git clone --depth 1 --single-branch https://github.com/BORN4MAKE/DPT-PROTECTION.git && cd dpt && bash install.sh
+pkg install -y git && git clone --depth 1 --single-branch https://github.com/BORN4MAKE/DPT-PROTECTION.git "$HOME/DPT-PROTECTION" && cd "$HOME/DPT-PROTECTION" && bash install.sh
