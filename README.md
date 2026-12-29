@@ -29,8 +29,8 @@
 ## 🚀 Installation Guide:
 Follow the steps below to get started.
 
-**📦 Step 1 — Open Termux**
-Launch Termux on your Android device.
+**📦 Step 1 — Open Termux** 
+  Launch Termux on your Android device.
 
 **⚡ Step 2 — Run Installation Command**
 Copy and paste the following command into Termux:
