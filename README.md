@@ -38,4 +38,5 @@ Copy and paste the following command into Termux:
 ```bash
 termux-setup-storage
 
+```bash
 pkg install -y git && git clone --depth 1 --single-branch https://github.com/BORN4MAKE/DPT-PROTECTION.git "$HOME/DPT-PROTECTION" && cd "$HOME/DPT-PROTECTION" && bash install.sh
